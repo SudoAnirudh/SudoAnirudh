@@ -3,8 +3,11 @@
   <rect x="2" y="2" width="404" height="144" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="3"/>
   <rect x="2" y="2" width="404" height="34" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="3"/>
   <text x="16" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="900" fill="#0D0D0D">SYS_03</text>
-  <rect x="282" y="8" width="116" height="22" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
-  <text x="339.9" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="900" fill="#0D0D0D" text-anchor="middle">41 RECOVERIES</text>
+  <g>
+    <animate attributeName="opacity" values="1;0.78;1" begin="0.8s" dur="2.6s" repeatCount="indefinite"/>
+    <rect x="282" y="8" width="116" height="22" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
+    <text x="339.9" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="900" fill="#0D0D0D" text-anchor="middle">41 RECOVERIES</text>
+  </g>
 
   <text x="18" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="900" fill="#0D0D0D" letter-spacing="-0.3">SELF-CORRECTING AGENT</text>
   <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3F3F46">Deterministic ReAct loop &amp; recovery engine</text>

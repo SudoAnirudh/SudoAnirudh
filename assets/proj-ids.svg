@@ -9,6 +9,9 @@
   <text x="148" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#3F3F46">Published in JETIR Vol. 12 Issue 7 (2025) • Paper ID: JETIRGX06137 • Flask + Scikit-Learn</text>
 
   <rect x="712" y="22" width="106" height="34" fill="#0D0D0D"/>
-  <rect x="709" y="19" width="106" height="34" fill="#B5E635" stroke="#0D0D0D" stroke-width="2.2"/>
-  <text x="762" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="900" fill="#0D0D0D" text-anchor="middle">VIEW REPO →</text>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 2,0; 0,0" dur="1.8s" repeatCount="indefinite"/>
+    <rect x="709" y="19" width="106" height="34" fill="#B5E635" stroke="#0D0D0D" stroke-width="2.2"/>
+    <text x="762" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="900" fill="#0D0D0D" text-anchor="middle">VIEW REPO →</text>
+  </g>
 </svg>
