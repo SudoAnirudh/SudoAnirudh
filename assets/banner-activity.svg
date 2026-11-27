@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="52" viewBox="0 0 840 52" fill="none">
+  <rect x="6" y="6" width="828" height="40" fill="#0D0D0D"/>
+  <rect x="2" y="2" width="828" height="40" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="3"/>
+  <rect x="2" y="2" width="54" height="40" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="3"/>
+  <text x="29" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="900" fill="#0D0D0D" text-anchor="middle">03</text>
+  <text x="74" y="27.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="900" fill="#0D0D0D" letter-spacing="0.8">GITHUB ACTIVITY</text>
+  <rect x="676" y="10" width="140" height="24" fill="#F4F4EE" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="746" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">LIVE TELEMETRY</text>
+</svg>

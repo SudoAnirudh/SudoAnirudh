@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="276" viewBox="0 0 840 276" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E5DC" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Hard offset shadow -->
+  <rect x="10" y="10" width="822" height="258" fill="#0D0D0D"/>
+
+  <!-- Main card with graph paper -->
+  <rect x="2" y="2" width="822" height="258" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="3"/>
+  <rect x="3.5" y="3.5" width="819" height="255" fill="url(#grid)"/>
+
+  <!-- Top Navbar -->
+  <rect x="2" y="2" width="822" height="48" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="3"/>
+
+  <!-- Left Brand Pill -->
+  <rect x="20" y="14" width="136" height="26" fill="#0D0D0D"/>
+  <rect x="17" y="11" width="136" height="26" fill="#B5E635" stroke="#0D0D0D" stroke-width="2.2"/>
+  <text x="85" y="28.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#0D0D0D" text-anchor="middle" letter-spacing="1">&lt;/&gt; ANIRUDH S</text>
+
+  <!-- Right Status Pill -->
+  <rect x="612" y="14" width="194" height="26" fill="#0D0D0D"/>
+  <rect x="609" y="11" width="194" height="26" fill="#6D4AFF" stroke="#0D0D0D" stroke-width="2.2"/>
+  <text x="706" y="28.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.8">OPEN TO ROLES • 2026</text>
+
+  <!-- Hero Eyebrow -->
+  <rect x="28" y="72" width="218" height="24" fill="#0D0D0D"/>
+  <rect x="25" y="69" width="218" height="24" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="134" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#0D0D0D" text-anchor="middle" letter-spacing="1">SYSTEMS_ARCHITECT.EXE</text>
+
+  <!-- Main Headline -->
+  <text x="25" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="900" fill="#0D0D0D" letter-spacing="-1.5">AI / ML ENGINEER</text>
+  <text x="25" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#27272A">&amp; Full-Stack AI Builder — Autonomous Agents, FastAPI + pgvector, Edge ML</text>
+
+  <!-- Bottom Neo-Brutalist Tag Row -->
+  <rect x="28" y="206" width="144" height="30" fill="#0D0D0D"/>
+  <rect x="25" y="203" width="144" height="30" fill="#B5E635" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="97" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">REACT AGENTS</text>
+
+  <rect x="184" y="206" width="174" height="30" fill="#0D0D0D"/>
+  <rect x="181" y="203" width="174" height="30" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="268" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">KUBERNETES / EKS</text>
+
+  <rect x="373" y="206" width="154" height="30" fill="#0D0D0D"/>
+  <rect x="370" y="203" width="154" height="30" fill="#6D4AFF" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="447" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">SUB-200MS RAG</text>
+
+  <rect x="542" y="206" width="136" height="30" fill="#0D0D0D"/>
+  <rect x="539" y="203" width="136" height="30" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="607" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">TFLITE EDGE</text>
+
+  <rect x="693" y="206" width="110" height="30" fill="#0D0D0D"/>
+  <rect x="690" y="203" width="110" height="30" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="745" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">JETIR '25</text>
+</svg>
