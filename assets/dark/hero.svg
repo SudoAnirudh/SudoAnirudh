@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#262E3B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="8" y="8" width="830" height="254" fill="#B5E635"/>
+  <rect x="2" y="2" width="830" height="254" fill="#161B22" stroke="#F4F4EE" stroke-width="3"/>
+  <rect x="3.5" y="3.5" width="827" height="251" fill="url(#grid)"/>
+
+  <rect x="2" y="2" width="830" height="46" fill="#161B22" stroke="#F4F4EE" stroke-width="3"/>
+
+  <rect x="20" y="13" width="136" height="26" fill="#6D4AFF"/>
+  <rect x="17" y="10" width="136" height="26" fill="#B5E635" stroke="#0D0D0D" stroke-width="2.2"/>
+  <text x="85" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#0D0D0D" text-anchor="middle" letter-spacing="1">&lt;/&gt; ANIRUDH S</text>
+
+  <rect x="602" y="13" width="210" height="26" fill="#B5E635"/>
+  <rect x="599" y="10" width="210" height="26" fill="#6D4AFF" stroke="#F4F4EE" stroke-width="2.2"/>
+  <circle cx="617" cy="23" r="4.5" fill="#B5E635" stroke="#0D0D0D" stroke-width="1.5">
+    <animate attributeName="r" values="4.5;6;4.5" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.55;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="713" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.8">OPEN TO ROLES • 2026</text>
+
+  <rect x="28" y="68" width="232" height="24" fill="#6D4AFF"/>
+  <rect x="25" y="65" width="232" height="24" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="2"/>
+  <text x="132" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#0D0D0D" text-anchor="middle" letter-spacing="1">SYSTEMS_ARCHITECT.EXE</text>
+  <rect x="234" y="70" width="8" height="14" fill="#0D0D0D">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="25" y="138" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="900" fill="#F4F4EE" letter-spacing="-1.5">AI / ML ENGINEER</text>
+  <text x="25" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" fill="#D4D4D8">&amp; Full-Stack AI Builder — Autonomous Agents, FastAPI + pgvector, Edge ML</text>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" begin="0s" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="28" y="200" width="144" height="30" fill="#6D4AFF"/>
+    <rect x="25" y="197" width="144" height="30" fill="#B5E635" stroke="#0D0D0D" stroke-width="2"/>
+    <text x="97" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">REACT AGENTS</text>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" begin="0.35s" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="184" y="200" width="174" height="30" fill="#B5E635"/>
+    <rect x="181" y="197" width="174" height="30" fill="#1E242E" stroke="#F4F4EE" stroke-width="2"/>
+    <text x="268" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#F4F4EE" text-anchor="middle">KUBERNETES / EKS</text>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" begin="0.7s" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="373" y="200" width="154" height="30" fill="#FF7A9E"/>
+    <rect x="370" y="197" width="154" height="30" fill="#6D4AFF" stroke="#F4F4EE" stroke-width="2"/>
+    <text x="447" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">SUB-200MS RAG</text>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" begin="1.05s" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="542" y="200" width="136" height="30" fill="#6D4AFF"/>
+    <rect x="539" y="197" width="136" height="30" fill="#1E242E" stroke="#F4F4EE" stroke-width="2"/>
+    <text x="607" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#F4F4EE" text-anchor="middle">TFLITE EDGE</text>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" begin="1.4s" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="693" y="200" width="110" height="30" fill="#B5E635"/>
+    <rect x="690" y="197" width="110" height="30" fill="#FF7A9E" stroke="#0D0D0D" stroke-width="2"/>
+    <text x="745" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" fill="#0D0D0D" text-anchor="middle">JETIR '25</text>
+  </g>
+</svg>

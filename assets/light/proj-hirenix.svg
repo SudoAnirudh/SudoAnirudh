@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="154" viewBox="0 0 414 154" fill="none">
+  <rect x="7" y="7" width="404" height="144" fill="#0D0D0D"/>
+  <rect x="2" y="2" width="404" height="144" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="3"/>
+  <rect x="2" y="2" width="404" height="34" fill="#6D4AFF" stroke="#0D0D0D" stroke-width="3"/>
+  <text x="16" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="900" fill="#FFFFFF">SYS_02</text>
+  <g>
+    <animate attributeName="opacity" values="1;0.78;1" begin="0.4s" dur="2.6s" repeatCount="indefinite"/>
+    <rect x="282" y="8" width="116" height="22" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2"/>
+    <text x="339.9" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="900" fill="#0D0D0D" text-anchor="middle">SUB-200MS API</text>
+  </g>
+
+  <text x="18" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="900" fill="#0D0D0D" letter-spacing="-0.3">HIRENIX</text>
+  <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3F3F46">AI career intelligence &amp; interview SaaS</text>
+  <rect x="18" y="112" width="80" height="22" fill="#F4F4EE" stroke="#0D0D0D" stroke-width="1.8"/>
+  <text x="58.2" y="126.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#0D0D0D" text-anchor="middle">pgvector</text>
+  <rect x="106.4" y="112" width="73" height="22" fill="#F4F4EE" stroke="#0D0D0D" stroke-width="1.8"/>
+  <text x="142.7" y="126.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#0D0D0D" text-anchor="middle">Next.js</text>
+  <rect x="187.0" y="112" width="56" height="22" fill="#F4F4EE" stroke="#0D0D0D" stroke-width="1.8"/>
+  <text x="215.0" y="126.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#0D0D0D" text-anchor="middle">Groq</text>
+  <rect x="251.0" y="112" width="96" height="22" fill="#F4F4EE" stroke="#0D0D0D" stroke-width="1.8"/>
+  <text x="299.0" y="126.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#0D0D0D" text-anchor="middle">NVIDIA NIM</text>
+</svg>
