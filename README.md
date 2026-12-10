@@ -36,23 +36,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack-pills.svg" /><img src="./assets/light/stack-pills.svg" alt="Tech Stack" width="100%" /></picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,docker,kubernetes,aws,redis,nextjs,react,ts,git,tensorflow,flutter&theme=dark&perline=14" />
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,docker,kubernetes,aws,redis,nextjs,react,ts,git,tensorflow,flutter&theme=light&perline=14" alt="Skill Icons" />
-  </picture>
-</p>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/banner-activity.svg" /><img src="./assets/light/banner-activity.svg" alt="03 GitHub Activity" width="100%" /></picture>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SudoAnirudh&show_icons=true&hide_border=false&border_radius=0&bg_color=161B22&border_color=B5E635&title_color=B5E635&icon_color=FF7A9E&text_color=F4F4EE" />
-    <img height="142" src="https://github-readme-stats.vercel.app/api?username=SudoAnirudh&show_icons=true&hide_border=false&border_radius=0&bg_color=F4F4EE&border_color=0D0D0D&title_color=0D0D0D&icon_color=6D4AFF&text_color=0D0D0D" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SudoAnirudh&show_icons=true&hide_border=false&border_radius=0&bg_color=0D1117&border_color=F4F4EE&title_color=F4F4EE&icon_color=A1A1AA&text_color=F4F4EE" />
+    <img height="142" src="https://github-readme-stats.vercel.app/api?username=SudoAnirudh&show_icons=true&hide_border=false&border_radius=0&bg_color=FFFFFF&border_color=0D0D0D&title_color=0D0D0D&icon_color=52525B&text_color=0D0D0D" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SudoAnirudh&hide_border=false&border_radius=0&background=161B22&border_color=B5E635&stroke=262E3B&ring=6D4AFF&fire=FF7A9E&currStreakNum=F4F4EE&sideNums=F4F4EE&currStreakLabel=B5E635&sideLabels=F4F4EE&dates=A1A1AA" />
-    <img height="142" src="https://github-readme-streak-stats.herokuapp.com/?user=SudoAnirudh&hide_border=false&border_radius=0&background=F4F4EE&border_color=0D0D0D&stroke=0D0D0D&ring=6D4AFF&fire=FF7A9E&currStreakNum=0D0D0D&sideNums=0D0D0D&currStreakLabel=6D4AFF&sideLabels=0D0D0D&dates=52525B" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SudoAnirudh&hide_border=false&border_radius=0&background=0D1117&border_color=F4F4EE&stroke=2D333B&ring=F4F4EE&fire=F4F4EE&currStreakNum=F4F4EE&sideNums=F4F4EE&currStreakLabel=F4F4EE&sideLabels=A1A1AA&dates=A1A1AA" />
+    <img height="142" src="https://github-readme-streak-stats.herokuapp.com/?user=SudoAnirudh&hide_border=false&border_radius=0&background=FFFFFF&border_color=0D0D0D&stroke=D4D4CE&ring=0D0D0D&fire=0D0D0D&currStreakNum=0D0D0D&sideNums=0D0D0D&currStreakLabel=0D0D0D&sideLabels=52525B&dates=52525B" alt="GitHub Streak" />
   </picture>
 </p>
 
