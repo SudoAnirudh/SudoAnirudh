@@ -1,5 +1,5 @@
 <a href="https://sudoanirudh.vercel.app/">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" /><img src="./assets/light/hero.svg" alt="Anirudh S — AI/ML & Full-Stack Engineer" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" /><img src="./assets/light/hero.svg" alt="Anirudh S" width="100%" /></picture>
 </a>
 
 <p align="center">
@@ -9,18 +9,12 @@
   <a href="mailto:anirudhsudheer@gmail.com">Email</a>
 </p>
 
-Previously at **MindMatrix** (GenAI) and **HEPro AI** (ML).
+AI & full-stack engineer from Kozhikode, India. Previously at **MindMatrix** and **HEPro AI**.
 
-### Projects
-
-- **[AgentKube](https://github.com/SudoAnirudh/AgentKube)** — Kubernetes multi-agent execution platform (`FastAPI`, `Celery`, `Redis`, `Terraform`)
-- **[Hirenix](https://hirenix-frontend.vercel.app)** — AI career intelligence and interview platform (`pgvector`, `Next.js`, `Groq`, `NVIDIA NIM`)
-- **[Self-Correcting Agent](https://github.com/SudoAnirudh/Self_Correcting_Agent)** — Deterministic ReAct loop with runtime recovery (`Python`, `Pydantic V2`)
-- **[AI Career Copilot](https://github.com/SudoAnirudh/AI_Career_Copilot)** — Agentic job discovery and semantic matching (`Gemini`, `FastAPI`, `ChromaDB`)
-- **[MessyData](https://github.com/SudoAnirudh/MessyData)** — Entity resolution and golden record pipeline (`RapidFuzz`, `SQLAlchemy`, `FastAPI`)
-- **[PashuSwasthya](https://github.com/SudoAnirudh/PashuSwasthya)** — Offline cattle health and breed classifier (`TFLite`, `MobileNetV3`, `Flutter`)
-- **[Intrusion Detection System](https://github.com/SudoAnirudh/Intrusion-Detection-System-Using-ML)** — Network intrusion detection using ML, published in JETIR Vol. 12 Issue 7 (2025)
-
-### Stack
-
-`Python` · `FastAPI` · `Postgres / pgvector` · `Docker` · `Kubernetes` · `AWS` · `Redis` · `Celery` · `Next.js` · `TypeScript` · `TFLite`
+- **[AgentKube](https://github.com/SudoAnirudh/AgentKube)** — Multi-agent runner on Kubernetes (`FastAPI`, `Celery`, `Redis`, `Terraform`)
+- **[Hirenix](https://hirenix-frontend.vercel.app)** — Interview & career prep app (`pgvector`, `Next.js`, `Groq`, `NVIDIA NIM`)
+- **[Self-Correcting Agent](https://github.com/SudoAnirudh/Self_Correcting_Agent)** — ReAct agent with runtime error recovery (`Python`, `Pydantic`)
+- **[AI Career Copilot](https://github.com/SudoAnirudh/AI_Career_Copilot)** — Job discovery & matching (`Gemini`, `FastAPI`, `ChromaDB`)
+- **[MessyData](https://github.com/SudoAnirudh/MessyData)** — Data deduplication pipeline (`RapidFuzz`, `SQLAlchemy`, `FastAPI`)
+- **[PashuSwasthya](https://github.com/SudoAnirudh/PashuSwasthya)** — Offline cattle breed & health app (`TFLite`, `MobileNetV3`, `Flutter`)
+- **[Intrusion Detection System](https://github.com/SudoAnirudh/Intrusion-Detection-System-Using-ML)** — Network intrusion detection in ML (JETIR '25)

@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="160" viewBox="0 0 840 160" fill="none">
-  <rect x="1.5" y="1.5" width="837" height="157" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
-  <text x="36" y="72" font-family="Georgia, 'Times New Roman', Times, serif" font-size="38" font-weight="700" fill="#0D0D0D" letter-spacing="-0.6">Anirudh S.</text>
-  <text x="36" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#52525B">AI / ML &amp; Full-Stack Engineer — Kozhikode, India</text>
-  <text x="36" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#52525B">Agents · FastAPI + pgvector · Kubernetes · Edge ML</text>
-  <g transform="translate(716, 36)" stroke="#0D0D0D" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" fill="none">
+  <rect x="1.5" y="1.5" width="837" height="129" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="1.6"/>
+  <text x="36" y="78" font-family="Georgia, 'Times New Roman', Times, serif" font-size="38" font-weight="700" fill="#0D0D0D" letter-spacing="-0.6">Anirudh S.</text>
+  <g transform="translate(722, 24)" stroke="#0D0D0D" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M 14 48 C 14 14, 78 14, 78 48" stroke-width="3.6"/>
     <path d="M 20 48 C 20 22, 72 22, 72 48" stroke-width="1.4"/>
     <rect x="4" y="44" width="15" height="32" rx="7" fill="#F4F3EE" stroke-width="2.6"/>
