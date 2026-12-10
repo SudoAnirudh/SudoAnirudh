@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="86" viewBox="0 0 840 86" fill="none">
-  <rect x="6" y="6" width="832" height="76" fill="#FF7A9E"/>
-  <rect x="2" y="2" width="832" height="76" fill="#1E242E" stroke="#F4F4EE" stroke-width="3"/>
-  <rect x="2" y="2" width="128" height="76" fill="#FF7A9E" stroke="#F4F4EE" stroke-width="3"/>
-  <text x="66" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="900" fill="#0D0D0D" text-anchor="middle">RESEARCH</text>
-  <text x="66" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#0D0D0D" text-anchor="middle">JETIR '25</text>
-
-  <text x="148" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="900" fill="#F4F4EE">INTRUSION DETECTION SYSTEM USING MACHINE LEARNING</text>
-  <text x="148" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D4D4D8">Published in JETIR Vol. 12 Issue 7 (2025) • Paper ID: JETIRGX06137 • Flask + Scikit-Learn</text>
-
-  <rect x="712" y="22" width="106" height="34" fill="#0D0D0D"/>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 2,0; 0,0" dur="1.8s" repeatCount="indefinite"/>
-    <rect x="709" y="19" width="106" height="34" fill="#B5E635" stroke="#0D0D0D" stroke-width="2.2"/>
-    <text x="762" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="900" fill="#0D0D0D" text-anchor="middle">VIEW REPO →</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" fill="none"> <rect x="1.5" y="1.5" width="837" height="89" fill="#0D1117" stroke="#F4F4EE" stroke-width="1.8"/> <rect x="1.5" y="1.5" width="142" height="89" fill="#161B22" stroke="#F4F4EE" stroke-width="1.8"/> <text x="72.5" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#A1A1AA" text-anchor="middle" letter-spacing="1">RESEARCH</text> <text x="72.5" y="60" font-family="Georgia, 'Times New Roman', Times, serif" font-size="17" font-weight="700" fill="#F4F4EE" text-anchor="middle">JETIR &apos;25</text> <text x="164" y="38" font-family="Georgia, 'Times New Roman', Times, serif" font-size="18" font-weight="700" fill="#F4F4EE">Intrusion Detection System Using Machine Learning</text> <text x="164" y="63" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#A1A1AA">Published in JETIR Vol. 12 Issue 7 (2025) · Paper ID: JETIRGX06137 · Flask + Scikit-Learn</text> <rect x="698" y="28" width="122" height="36" rx="2" fill="#F4F4EE"/> <text x="759" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0D1117" text-anchor="middle" letter-spacing="0.6">VIEW REPO →</text> </svg>
